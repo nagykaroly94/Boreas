@@ -6,9 +6,9 @@ A Boreas egy ESP32-C3 alapú környezetfigyelő. Hőmérsékletet és páratarta
 | Elem | Bekötés |
 |---|---|
 | ESP32-C3 | vezérlő |
-| DHT11 érzékelő | adat: GPIO3, 5V |
-| Nyomógomb | adat: GPIO2 |
-| SSD1306 OLED, 128×64, I2C (0x3C) | SDA: GPIO8, SCL: GPIO9, 3V3 |
+| DHT11 érzékelő | adat: GPIO3, 5V, GND |
+| Nyomógomb | adat: GPIO2, GND |
+| SSD1306 OLED, 128×64, I2C (0x3C) | SDA: GPIO8, SCL: GPIO9, 3V3, GND |
 
 Könyvtárak: Adafruit GFX, Adafruit SSD1306, DHT sensor library, Adafruit Unified Sensor.
 
