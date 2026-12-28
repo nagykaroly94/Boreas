@@ -71,3 +71,7 @@ Az admin jelszót az első beállításkor kell megadni (8–63 karakter). Ugyan
 
 - A szerverek tanúsítványát a kód nem ellenőrzi, a beállítóoldal sima HTTP, a jelszavak titkosítás nélkül tárolódnak.
 - Elfelejtett admin jelszónál a teljes flash törlése és újrafeltöltés segít.
+
+## 3D Modell
+
+A ház és részei [SolidCraft](https://solidcraft.io/) CAD program segítségével készültek.
